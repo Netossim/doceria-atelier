@@ -4,7 +4,7 @@ import br.doceria.dominio.*;
 import java.util.*;
 import java.util.function.Consumer;
 
-/** Mantélém a fila de produção: só pedidos EM_PREPARO aparecem na tela da cozinha. */
+/** Mantém a fila de produção: só pedidos EM_PREPARO aparecem na tela da cozinha. */
 public class PainelCozinha implements OuvinteStatus {
     private final Set<String> fila = new LinkedHashSet<>();
     private final Consumer<String> saida;
